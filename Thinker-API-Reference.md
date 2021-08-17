@@ -1,7 +1,8 @@
 # Thinker API Reference
 Based on REST API
 
-### Endpoints
+## Endpoints
+### Devices
 `/devices`
 * `GET` return list of devices
 * `POST` register new device (also bit device register their own type)
