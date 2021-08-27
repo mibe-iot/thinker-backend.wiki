@@ -6,7 +6,7 @@ Based on REST API
 `/devices`
 * `GET` return list of devices
 * `POST` register new device (also bit device register their own type)
-* `DELETE` deregiser device
+* `DELETE` delete device
 
 `/devices/{id}`
 * `GET` gets status, IP address and etc.
