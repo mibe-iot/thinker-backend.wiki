@@ -6,11 +6,11 @@ Based on REST API
 `/devices`
 * `GET` return list of devices
 * `POST` register new device (also bit device register their own type)
-* `DELETE` delete device
 
 `/devices/{id}`
 * `GET` gets status, IP address and etc.
 * `PATCH` sets status, name
+* `DELETE` delete device
 
 `/devices/{id}/reports?page&size`
 * `GET` returns collected information from selected bit device
