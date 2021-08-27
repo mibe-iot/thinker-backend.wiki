@@ -9,7 +9,7 @@ Based on REST API
 
 `/devices/{id}`
 * `GET` gets status, IP address and etc.
-* `PATCH` sets status, name
+* `PATCH` sets description, name
 * `DELETE` delete device
 
 `/devices/{id}/reports?page&size`
