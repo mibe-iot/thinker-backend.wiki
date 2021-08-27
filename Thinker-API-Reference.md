@@ -14,9 +14,7 @@ Based on REST API
 
 `/devices/{id}/reports?page&size`
 * `GET` returns collected information from selected bit device
-
+* `POST` uploads last bit device measurements 
 
 `/devices/{id}/reports/last`
 * `GET` returns current data from bit device
-* `POST` uploads last bit device measurements 
-
