@@ -12,9 +12,11 @@ Based on REST API
 * `GET` gets status, IP address and etc.
 * `PATCH` sets status, name
 
-`/devices/{id}/data/actual`
+`/devices/{id}/reports?page&size`
+* `GET` returns collected information from selected bit device
+
+
+`/devices/{id}/reports/last`
 * `GET` returns current data from bit device
 * `POST` uploads last bit device measurements 
 
-`/devices/{id}/history?page&size`
-* `GET` returns collected information from selected bit device
